@@ -2,9 +2,9 @@
 
 **High-Speed Bollinger Band Strategy Backtester**
 
-A high-performance Python backtesting engine that optimizes Bollinger
-Band trading strategies using cached indicator calculations and
-efficient trade simulation.
+A high-performance Python backtesting engine that optimizes Bollinger Band trading strategies on Bitcoin futures using cached indicator calculations and efficient trade simulation by equally splitting the workload on all available CPU cores using python multiprocessing.
+
+Built on - October 2024
 
 ## Table of Contents
 
@@ -70,8 +70,8 @@ Required packages: - pandas - pandas-ta - numpy - tvDatafeed
 ### Installation
 
 ``` bash
-git clone https://github.com/yourusername/high-speed-backtester.git
-cd high-speed-backtester
+git clone https://github.com/pandiyan07/Performance-enhancement-using-caching-for-BTC-trading-strategy-backtester.git
+cd Performance-enhancement-using-caching-for-BTC-trading-strategy-backtester
 pip install pandas pandas-ta numpy tvDatafeed
 python "increasing the bactest speed.py"
 ```
